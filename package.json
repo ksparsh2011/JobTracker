@@ -1,0 +1,21 @@
+{
+  "name": "pipeline50",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Job-hunt console: comp-floor filtering, ATS scoring, resume tailoring, pipeline tracking",
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w client\" \"node server/index.js\"",
+    "build": "npm run build -w client",
+    "start": "node server/index.js",
+    "setup": "npm install && npm run build"
+  },
+  "workspaces": ["client"],
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
