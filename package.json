@@ -5,17 +5,21 @@
   "type": "module",
   "description": "Job-hunt console: comp-floor filtering, ATS scoring, resume tailoring, pipeline tracking",
   "scripts": {
-    "dev": "concurrently \"npm run dev -w client\" \"node server/index.js\"",
+    "dev": "concurrently \"npm run dev -w client\" \"nodemon server/index.js\"",
     "build": "npm run build -w client",
     "start": "node server/index.js",
     "setup": "npm install && npm run build"
   },
-  "workspaces": ["client"],
+  "workspaces": [
+    "client"
+  ],
   "dependencies": {
     "dotenv": "^16.4.5",
-    "express": "^4.21.0"
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3"
   },
   "devDependencies": {
-    "concurrently": "^9.0.0"
+    "concurrently": "^9.0.0",
+    "nodemon": "^3.1.14"
   }
 }
